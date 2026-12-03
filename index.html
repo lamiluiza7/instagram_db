@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Instagram</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #fce4ec;
+            text-align: center;
+        }
+
+        h1 {
+            color: #d63384;
+        }
+
+        .container {
+            background: white;
+            width: 350px;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 7px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: #d63384;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 90%;
+            cursor: pointer;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #c2185b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Meu Instagram</h1>
+
+    <div class="container">
+
+        <h3>Cadastrar usuário</h3>
+
+        <form action="usuarios.php" method="POST">
+            <input type="text" name="nome" placeholder="Nome" required>
+            <input type="text" name="username" placeholder="Usuário" required>
+            <input type="email" name="email" placeholder="E-mail" required>
+            <input type="password" name="senha" placeholder="Senha" required>
+
+            <button type="submit">Cadastrar usuário</button>
+        </form>
+
+        <hr>
+
+        <h3>Nova publicação</h3>
+
+        <form action="publicacoes.php" method="POST">
+            <input type="number" name="id_usuario" placeholder="ID do usuário" required>
+            <input type="text" name="legenda" placeholder="Legenda">
+            <input type="text" name="imagem_url" placeholder="Imagem">
+
+            <button type="submit">Publicar</button>
+        </form>
+
+        <hr>
+
+        <h3>Curtir publicação</h3>
+
+        <form action="curtidas.php" method="POST">
+            <input type="number" name="id_usuario" placeholder="ID do usuário" required>
+            <input type="number" name="id_publicacao" placeholder="ID da publicação" required>
+
+            <button type="submit">Curtir</button>
+        </form>
+
+    </div>
+
+</body>
+</html>
